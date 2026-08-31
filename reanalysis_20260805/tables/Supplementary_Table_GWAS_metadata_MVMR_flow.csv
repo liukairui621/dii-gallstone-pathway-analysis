@@ -1,0 +1,7 @@
+"strategy","dataset_id","trait","first_author","publication_year","population","sample_size","unit","genome_build","exposure_associations_available","genome_wide_significant_source_variants"
+"Exact-SNP","ieu-b-111","triglycerides","Richardson, Tom",2020,"European",441016,NA,"HG19/GRCh37",389,68
+"Exact-SNP","ieu-b-35","C-Reactive protein level","Ligthart, S",2018,"European",204402,NA,"HG19/GRCh37",389,17
+"Exact-SNP","ieu-b-40","body mass index","Yengo, L",2018,"European",681275,NA,"HG19/GRCh37",389,325
+"Proxy-assisted","ieu-b-111","triglycerides","Richardson, Tom",2020,"European",441016,NA,"HG19/GRCh37",437,114
+"Proxy-assisted","ieu-b-35","C-Reactive protein level","Ligthart, S",2018,"European",204402,NA,"HG19/GRCh37",437,20
+"Proxy-assisted","ieu-b-40","body mass index","Yengo, L",2018,"European",681275,NA,"HG19/GRCh37",437,330

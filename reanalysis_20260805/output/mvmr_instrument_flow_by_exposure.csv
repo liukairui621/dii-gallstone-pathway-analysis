@@ -1,0 +1,7 @@
+"dataset_id","strategy","exposure_associations_available","genome_wide_significant_source_variants"
+"ieu-b-111","Exact-SNP",389,68
+"ieu-b-35","Exact-SNP",389,17
+"ieu-b-40","Exact-SNP",389,325
+"ieu-b-111","Proxy-assisted",437,114
+"ieu-b-35","Proxy-assisted",437,20
+"ieu-b-40","Proxy-assisted",437,330

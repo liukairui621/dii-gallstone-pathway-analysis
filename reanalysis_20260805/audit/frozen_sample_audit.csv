@@ -1,0 +1,5 @@
+"cohort","definition","n","gallstone_cases","details"
+"primary","CAP-complete common sample, Day 1 exposure and weight",6018,620,"WTDRD1PP.x"
+"primary","CAP-complete common sample, complete two-day exposure and weight",5217,548,"WTDR2DPP.x"
+"validation","CAP-complete common sample, Day 1 exposure and weight",3924,438,"validation_wt_day1"
+"validation","CAP-complete common sample, complete two-day exposure and weight",3493,407,"validation_wt_two_day"

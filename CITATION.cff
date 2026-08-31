@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "Comparing adiposity, hepatic fat, and systemic inflammation in the Dietary Inflammatory Index-gallstone disease association: evidence from two NHANES cycles and Mendelian randomization"
+type: software
+authors:
+  - family-names: Chen
+    given-names: Rong
+  - family-names: He
+    given-names: Wei
+  - family-names: He
+    given-names: Yaobin
+  - family-names: Qian
+    given-names: Yan
+  - family-names: Liu
+    given-names: Kairui
+  - family-names: Huang
+    given-names: Youxing
+repository-code: "https://github.com/liukairui621/dii-gallstone-pathway-analysis"
+url: "https://github.com/liukairui621/dii-gallstone-pathway-analysis"
+license: MIT
+date-released: 2026-08-30
+version: 1.0.0

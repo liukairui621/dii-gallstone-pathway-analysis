@@ -1,0 +1,231 @@
+"cohort","variable","level","n"
+"NHANES 2017-March 2020","age","20",100
+"NHANES 2017-March 2020","age","21",100
+"NHANES 2017-March 2020","age","22",119
+"NHANES 2017-March 2020","age","23",119
+"NHANES 2017-March 2020","age","24",101
+"NHANES 2017-March 2020","age","25",108
+"NHANES 2017-March 2020","age","26",92
+"NHANES 2017-March 2020","age","27",98
+"NHANES 2017-March 2020","age","28",115
+"NHANES 2017-March 2020","age","29",116
+"NHANES 2017-March 2020","age","30",102
+"NHANES 2017-March 2020","age","31",113
+"NHANES 2017-March 2020","age","32",123
+"NHANES 2017-March 2020","age","33",130
+"NHANES 2017-March 2020","age","34",111
+"NHANES 2017-March 2020","age","35",95
+"NHANES 2017-March 2020","age","36",116
+"NHANES 2017-March 2020","age","37",103
+"NHANES 2017-March 2020","age","38",109
+"NHANES 2017-March 2020","age","39",120
+"NHANES 2017-March 2020","age","40",115
+"NHANES 2017-March 2020","age","41",122
+"NHANES 2017-March 2020","age","42",126
+"NHANES 2017-March 2020","age","43",117
+"NHANES 2017-March 2020","age","44",110
+"NHANES 2017-March 2020","age","45",126
+"NHANES 2017-March 2020","age","46",113
+"NHANES 2017-March 2020","age","47",129
+"NHANES 2017-March 2020","age","48",130
+"NHANES 2017-March 2020","age","49",105
+"NHANES 2017-March 2020","age","50",116
+"NHANES 2017-March 2020","age","51",106
+"NHANES 2017-March 2020","age","52",121
+"NHANES 2017-March 2020","age","53",112
+"NHANES 2017-March 2020","age","54",136
+"NHANES 2017-March 2020","age","55",170
+"NHANES 2017-March 2020","age","56",142
+"NHANES 2017-March 2020","age","57",125
+"NHANES 2017-March 2020","age","58",113
+"NHANES 2017-March 2020","age","59",139
+"NHANES 2017-March 2020","age","60",202
+"NHANES 2017-March 2020","age","61",175
+"NHANES 2017-March 2020","age","62",170
+"NHANES 2017-March 2020","age","63",174
+"NHANES 2017-March 2020","age","64",153
+"NHANES 2017-March 2020","age","65",129
+"NHANES 2017-March 2020","age","66",129
+"NHANES 2017-March 2020","age","67",119
+"NHANES 2017-March 2020","age","68",110
+"NHANES 2017-March 2020","age","69",121
+"NHANES 2017-March 2020","age","70",127
+"NHANES 2017-March 2020","age","71",107
+"NHANES 2017-March 2020","age","72",99
+"NHANES 2017-March 2020","age","73",80
+"NHANES 2017-March 2020","age","74",87
+"NHANES 2017-March 2020","age","75",74
+"NHANES 2017-March 2020","age","76",61
+"NHANES 2017-March 2020","age","77",58
+"NHANES 2017-March 2020","age","78",57
+"NHANES 2017-March 2020","age","79",51
+"NHANES 2017-March 2020","age","80",460
+"NHANES 2017-March 2020","age",NA,0
+"NHANES 2017-March 2020","sex_f","Male",3609
+"NHANES 2017-March 2020","sex_f","Female",3797
+"NHANES 2017-March 2020","sex_f",NA,0
+"NHANES 2017-March 2020","race_r","Non-Hispanic White",2662
+"NHANES 2017-March 2020","race_r","Non-Hispanic Black",1966
+"NHANES 2017-March 2020","race_r","Hispanic",1599
+"NHANES 2017-March 2020","race_r","Non-Hispanic Asian/Other",1179
+"NHANES 2017-March 2020","race_r",NA,0
+"NHANES 2017-March 2020","education_r","Less than high school",1295
+"NHANES 2017-March 2020","education_r","High school/GED",1789
+"NHANES 2017-March 2020","education_r","College or above",4313
+"NHANES 2017-March 2020","education_r",NA,9
+"NHANES 2017-March 2020","pir_r","<1.3",1800
+"NHANES 2017-March 2020","pir_r","1.3-3.5",2532
+"NHANES 2017-March 2020","pir_r",">3.5",2153
+"NHANES 2017-March 2020","pir_r","Unknown",921
+"NHANES 2017-March 2020","pir_r",NA,0
+"NHANES 2017-March 2020","smoking_status","Never",4273
+"NHANES 2017-March 2020","smoking_status","Former",1808
+"NHANES 2017-March 2020","smoking_status","Current",1321
+"NHANES 2017-March 2020","smoking_status",NA,4
+"NHANES 2017-March 2020","alcohol_status_f","Non-drinker",640
+"NHANES 2017-March 2020","alcohol_status_f","Drinker",6563
+"NHANES 2017-March 2020","alcohol_status_f",NA,203
+"NHANES 2017-March 2020","pa_binary","Inactive",3879
+"NHANES 2017-March 2020","pa_binary","Any activity",3525
+"NHANES 2017-March 2020","pa_binary",NA,2
+"NHANES 2017-March 2020","diabetes_r","No",6042
+"NHANES 2017-March 2020","diabetes_r","Yes/borderline",1362
+"NHANES 2017-March 2020","diabetes_r",NA,2
+"NHANES 2017-March 2020","hypertension_f","No",4508
+"NHANES 2017-March 2020","hypertension_f","Yes",2888
+"NHANES 2017-March 2020","hypertension_f",NA,10
+"NHANES 2017-March 2020","lipid_med_f","No",5736
+"NHANES 2017-March 2020","lipid_med_f","Yes",1670
+"NHANES 2017-March 2020","lipid_med_f",NA,0
+"NHANES 2017-March 2020","estrogen_f","No",7204
+"NHANES 2017-March 2020","estrogen_f","Yes",202
+"NHANES 2017-March 2020","estrogen_f",NA,0
+"NHANES 2017-March 2020","race_r","Non-Hispanic White",2662
+"NHANES 2017-March 2020","race_r","Non-Hispanic Black",1966
+"NHANES 2017-March 2020","race_r","Hispanic",1599
+"NHANES 2017-March 2020","race_r","Non-Hispanic Asian/Other",1179
+"NHANES 2017-March 2020","race_r",NA,0
+"NHANES 2017-March 2020","education_r","Less than high school",1295
+"NHANES 2017-March 2020","education_r","High school/GED",1789
+"NHANES 2017-March 2020","education_r","College or above",4313
+"NHANES 2017-March 2020","education_r",NA,9
+"NHANES 2017-March 2020","pir_r","<1.3",1800
+"NHANES 2017-March 2020","pir_r","1.3-3.5",2532
+"NHANES 2017-March 2020","pir_r",">3.5",2153
+"NHANES 2017-March 2020","pir_r","Unknown",921
+"NHANES 2017-March 2020","pir_r",NA,0
+"NHANES August 2021-August 2023","age","20",27
+"NHANES August 2021-August 2023","age","21",46
+"NHANES August 2021-August 2023","age","22",38
+"NHANES August 2021-August 2023","age","23",45
+"NHANES August 2021-August 2023","age","24",37
+"NHANES August 2021-August 2023","age","25",39
+"NHANES August 2021-August 2023","age","26",44
+"NHANES August 2021-August 2023","age","27",51
+"NHANES August 2021-August 2023","age","28",50
+"NHANES August 2021-August 2023","age","29",57
+"NHANES August 2021-August 2023","age","30",61
+"NHANES August 2021-August 2023","age","31",68
+"NHANES August 2021-August 2023","age","32",62
+"NHANES August 2021-August 2023","age","33",63
+"NHANES August 2021-August 2023","age","34",70
+"NHANES August 2021-August 2023","age","35",59
+"NHANES August 2021-August 2023","age","36",54
+"NHANES August 2021-August 2023","age","37",62
+"NHANES August 2021-August 2023","age","38",50
+"NHANES August 2021-August 2023","age","39",71
+"NHANES August 2021-August 2023","age","40",66
+"NHANES August 2021-August 2023","age","41",57
+"NHANES August 2021-August 2023","age","42",55
+"NHANES August 2021-August 2023","age","43",68
+"NHANES August 2021-August 2023","age","44",68
+"NHANES August 2021-August 2023","age","45",50
+"NHANES August 2021-August 2023","age","46",64
+"NHANES August 2021-August 2023","age","47",42
+"NHANES August 2021-August 2023","age","48",51
+"NHANES August 2021-August 2023","age","49",55
+"NHANES August 2021-August 2023","age","50",47
+"NHANES August 2021-August 2023","age","51",71
+"NHANES August 2021-August 2023","age","52",63
+"NHANES August 2021-August 2023","age","53",66
+"NHANES August 2021-August 2023","age","54",56
+"NHANES August 2021-August 2023","age","55",74
+"NHANES August 2021-August 2023","age","56",53
+"NHANES August 2021-August 2023","age","57",83
+"NHANES August 2021-August 2023","age","58",97
+"NHANES August 2021-August 2023","age","59",96
+"NHANES August 2021-August 2023","age","60",132
+"NHANES August 2021-August 2023","age","61",133
+"NHANES August 2021-August 2023","age","62",134
+"NHANES August 2021-August 2023","age","63",120
+"NHANES August 2021-August 2023","age","64",117
+"NHANES August 2021-August 2023","age","65",131
+"NHANES August 2021-August 2023","age","66",107
+"NHANES August 2021-August 2023","age","67",126
+"NHANES August 2021-August 2023","age","68",144
+"NHANES August 2021-August 2023","age","69",99
+"NHANES August 2021-August 2023","age","70",120
+"NHANES August 2021-August 2023","age","71",110
+"NHANES August 2021-August 2023","age","72",95
+"NHANES August 2021-August 2023","age","73",103
+"NHANES August 2021-August 2023","age","74",72
+"NHANES August 2021-August 2023","age","75",81
+"NHANES August 2021-August 2023","age","76",64
+"NHANES August 2021-August 2023","age","77",53
+"NHANES August 2021-August 2023","age","78",46
+"NHANES August 2021-August 2023","age","79",59
+"NHANES August 2021-August 2023","age","80",266
+"NHANES August 2021-August 2023","age",NA,0
+"NHANES August 2021-August 2023","sex_f","Male",2054
+"NHANES August 2021-August 2023","sex_f","Female",2594
+"NHANES August 2021-August 2023","sex_f",NA,0
+"NHANES August 2021-August 2023","race_r","Non-Hispanic White",2894
+"NHANES August 2021-August 2023","race_r","Non-Hispanic Black",524
+"NHANES August 2021-August 2023","race_r","Hispanic",743
+"NHANES August 2021-August 2023","race_r","Non-Hispanic Asian/Other",487
+"NHANES August 2021-August 2023","race_r",NA,0
+"NHANES August 2021-August 2023","education_r","Less than high school",493
+"NHANES August 2021-August 2023","education_r","High school/GED",924
+"NHANES August 2021-August 2023","education_r","College or above",3231
+"NHANES August 2021-August 2023","education_r",NA,0
+"NHANES August 2021-August 2023","pir_r","<1.3",812
+"NHANES August 2021-August 2023","pir_r","1.3-3.5",1557
+"NHANES August 2021-August 2023","pir_r",">3.5",1739
+"NHANES August 2021-August 2023","pir_r","Unknown",540
+"NHANES August 2021-August 2023","pir_r",NA,0
+"NHANES August 2021-August 2023","smoking_status","Never",2732
+"NHANES August 2021-August 2023","smoking_status","Former",1271
+"NHANES August 2021-August 2023","smoking_status","Current",639
+"NHANES August 2021-August 2023","smoking_status",NA,6
+"NHANES August 2021-August 2023","alcohol_status_f","Non-drinker",357
+"NHANES August 2021-August 2023","alcohol_status_f","Drinker",3876
+"NHANES August 2021-August 2023","alcohol_status_f",NA,415
+"NHANES August 2021-August 2023","pa_binary","Inactive",848
+"NHANES August 2021-August 2023","pa_binary","Any activity",3777
+"NHANES August 2021-August 2023","pa_binary",NA,23
+"NHANES August 2021-August 2023","diabetes_r","No",3815
+"NHANES August 2021-August 2023","diabetes_r","Yes/borderline",833
+"NHANES August 2021-August 2023","diabetes_r",NA,0
+"NHANES August 2021-August 2023","hypertension_f","No",2820
+"NHANES August 2021-August 2023","hypertension_f","Yes",1825
+"NHANES August 2021-August 2023","hypertension_f",NA,3
+"NHANES August 2021-August 2023","lipid_med_f","No",3232
+"NHANES August 2021-August 2023","lipid_med_f","Yes",1416
+"NHANES August 2021-August 2023","lipid_med_f",NA,0
+"NHANES August 2021-August 2023","estrogen_f","No",4336
+"NHANES August 2021-August 2023","estrogen_f","Yes",312
+"NHANES August 2021-August 2023","estrogen_f",NA,0
+"NHANES August 2021-August 2023","race_r","Non-Hispanic White",2894
+"NHANES August 2021-August 2023","race_r","Non-Hispanic Black",524
+"NHANES August 2021-August 2023","race_r","Hispanic",743
+"NHANES August 2021-August 2023","race_r","Non-Hispanic Asian/Other",487
+"NHANES August 2021-August 2023","race_r",NA,0
+"NHANES August 2021-August 2023","education_r","Less than high school",493
+"NHANES August 2021-August 2023","education_r","High school/GED",924
+"NHANES August 2021-August 2023","education_r","College or above",3231
+"NHANES August 2021-August 2023","education_r",NA,0
+"NHANES August 2021-August 2023","pir_r","<1.3",812
+"NHANES August 2021-August 2023","pir_r","1.3-3.5",1557
+"NHANES August 2021-August 2023","pir_r",">3.5",1739
+"NHANES August 2021-August 2023","pir_r","Unknown",540
+"NHANES August 2021-August 2023","pir_r",NA,0

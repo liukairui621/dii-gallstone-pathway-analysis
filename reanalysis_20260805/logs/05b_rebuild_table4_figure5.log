@@ -1,0 +1,74 @@
+Warning message:
+`geom_errorbarh()` was deprecated in ggplot2 4.0.0.
+ℹ Please use the `orientation` argument of `geom_errorbar()` instead. 
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+`height` was translated to `width`.
+Rebuilt Table 4 rows: 24 
+                           Section                  Exposure          Method
+ Univariable and targeted analyses                       BMI             IVW
+ Univariable and targeted analyses           Circulating CRP             IVW
+ Univariable and targeted analyses           Circulating CRP Weighted median
+ Univariable and targeted analyses  GWAS-defined NAFLD proxy             IVW
+ Univariable and targeted analyses  GWAS-defined NAFLD proxy        MR-Egger
+ Univariable and targeted analyses  GWAS-defined NAFLD proxy Weighted median
+ Univariable and targeted analyses                IL6R proxy      Wald ratio
+ Univariable and targeted analyses PNPLA3/TM6SF2 NAFLD proxy             IVW
+ Univariable and targeted analyses                   cis-CRP             IVW
+          Exact-SNP MVMR (primary)                       BMI          MV-IVW
+          Exact-SNP MVMR (primary)                       BMI   Robust MV-IVW
+          Exact-SNP MVMR (primary)                       BMI        MV-Egger
+          Exact-SNP MVMR (primary)                       BMI       MV-median
+          Exact-SNP MVMR (primary)           Circulating CRP          MV-IVW
+          Exact-SNP MVMR (primary)           Circulating CRP   Robust MV-IVW
+          Exact-SNP MVMR (primary)           Circulating CRP        MV-Egger
+          Exact-SNP MVMR (primary)           Circulating CRP       MV-median
+          Exact-SNP MVMR (primary)             Triglycerides          MV-IVW
+          Exact-SNP MVMR (primary)             Triglycerides   Robust MV-IVW
+          Exact-SNP MVMR (primary)             Triglycerides        MV-Egger
+          Exact-SNP MVMR (primary)             Triglycerides       MV-median
+ Proxy-assisted MVMR (sensitivity)                       BMI          MV-IVW
+ Proxy-assisted MVMR (sensitivity)           Circulating CRP          MV-IVW
+ Proxy-assisted MVMR (sensitivity)             Triglycerides          MV-IVW
+ Variants          OR_95CI      P                             Note
+      478 1.67 (1.57-1.78) <0.001                                 
+       54 1.05 (0.90-1.22)  0.534                                 
+       54 1.04 (0.96-1.13)  0.311                                 
+        4 0.86 (0.65-1.13)  0.284                                 
+        4 0.94 (0.41-2.14)  0.891                                 
+        4 0.86 (0.82-0.92) <0.001                                 
+        1 0.73 (0.61-0.87) <0.001                        rs2228145
+        2 0.85 (0.73-1.00)  0.045 Random-effects IVW; two variants
+        3 1.00 (0.90-1.13)  0.935                                 
+      386 1.66 (1.52-1.82) <0.001                Primary estimator
+      386 1.64 (1.52-1.77) <0.001            Estimator sensitivity
+      386 1.66 (1.39-1.99) <0.001            Estimator sensitivity
+      386 1.68 (1.54-1.83) <0.001            Estimator sensitivity
+      386 1.11 (1.02-1.20)  0.015                Primary estimator
+      386 1.07 (1.01-1.14)  0.031            Estimator sensitivity
+      386 1.11 (1.02-1.20)  0.015            Estimator sensitivity
+      386 1.04 (0.96-1.13)  0.297            Estimator sensitivity
+      386 0.92 (0.85-1.00)  0.040                Primary estimator
+      386 0.96 (0.91-1.02)  0.218            Estimator sensitivity
+      386 0.92 (0.85-1.00)  0.041            Estimator sensitivity
+      386 0.96 (0.89-1.03)  0.243            Estimator sensitivity
+      433 1.68 (1.52-1.86) <0.001     47 proxy-only variants added
+      433 1.06 (0.97-1.16)  0.193     47 proxy-only variants added
+      433 0.98 (0.90-1.06)  0.550     47 proxy-only variants added
+
+Figure 5 files:
+                                   file  bytes                              md5
+                 Figure5_mr_summary.pdf  29361 6fb9a736b213956999eb9080298f1957
+                 Figure5_mr_summary.tif 835910 922b757cf52b6318a0bd45a42dfd97b2
+   Figure5A_univariable_targeted_MR.pdf  25170 c30def4a2e63e45d7b152a1c999bc634
+   Figure5A_univariable_targeted_MR.tif 272646 9b173951742eeae1b62aa2dc31f131a1
+        Figure5B_exact_MVMR_methods.pdf  23951 6fc5cb84d20a73a33cefcc8d1552d21c
+        Figure5B_exact_MVMR_methods.tif 306054 599ff7bd0863acd480b6d6ccc7b87992
+ Figure5C_MVMR_strategy_sensitivity.pdf  22674 0f153e9dfabd2aa9cf04c0115e5f7d01
+ Figure5C_MVMR_strategy_sensitivity.tif 199900 757213d2fed1297a0a26a4a75899f696

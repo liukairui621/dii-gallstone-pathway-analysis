@@ -1,0 +1,5 @@
+"cohort","sample","n","cases","weighted_prevalence","standard_error","design_df"
+"NHANES 2017-March 2020","Association-eligible",7406,812,0.108947146197629,0.00737298338409215,25
+"NHANES 2017-March 2020","Common pathway",6016,619,0.105485647454087,0.00752250706332069,25
+"NHANES August 2021-August 2023","Association-eligible",4648,540,0.0917897592297068,0.00759976006826924,15
+"NHANES August 2021-August 2023","Common pathway",3515,397,0.088247717241847,0.00761066536176861,15

@@ -1,0 +1,4 @@
+"id.exposure","exposure","id.outcome","outcome","nsnp","b","se","pval","or","ci_lower","ci_upper","proxy_policy"
+"ieu-b-111","triglycerides || id:ieu-b-111","uI4jxr","Cholelithiasis, FinnGen R11 K11_CHOLELITH",68,-0.0850859810988541,0.0413699670974044,0.039714231886073,0.918433313101002,0.846902564758562,0.996005663123899,"Exact SNPs only; no LD proxy substitution"
+"ieu-b-35","C-Reactive protein level || id:ieu-b-35","uI4jxr","Cholelithiasis, FinnGen R11 K11_CHOLELITH",17,0.100599712696593,0.0412667813270276,0.0147773896944113,1.10583390188716,1.01991399747229,1.19899189695767,"Exact SNPs only; no LD proxy substitution"
+"ieu-b-40","body mass index || id:ieu-b-40","uI4jxr","Cholelithiasis, FinnGen R11 K11_CHOLELITH",322,0.509620133971526,0.046848245680928,1.46578521481457e-27,1.66465872752746,1.51861579640905,1.82474638133351,"Exact SNPs only; no LD proxy substitution"

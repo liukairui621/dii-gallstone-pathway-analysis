@@ -1,0 +1,13 @@
+PUBLIC RELEASE AUDIT
+Date: 2026-08-30
+Repository: dii-gallstone-pathway-analysis
+
+Files scanned: 88
+Local-path, host, email-account, or JWT-like findings: 0
+Serialized or compressed data objects present: 0
+
+Result: PASS
+
+The public directory contains R code, documentation, aggregate CSV outputs, selected logs, and a DII parameter table.
+No participant-level NHANES data, FinnGen summary file, RDS model objects, API credentials, or local absolute paths are included.
+The OpenGWAS authentication check confirms configuration without printing the token value.

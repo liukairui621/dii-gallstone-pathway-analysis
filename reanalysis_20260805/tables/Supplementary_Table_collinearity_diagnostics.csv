@@ -1,0 +1,17 @@
+"cohort","n","cases","diagnostic","variable_or_block","estimate"
+"NHANES 2017-March 2020",6016,619,"Survey-weighted correlation","bmi-cap",0.567847957031424
+"NHANES 2017-March 2020",6016,619,"Survey-weighted correlation","bmi-ln_hscrp",0.459805775906286
+"NHANES 2017-March 2020",6016,619,"Survey-weighted correlation","cap-ln_hscrp",0.324791787705948
+"NHANES August 2021-August 2023",3515,397,"Survey-weighted correlation","bmi-cap",0.566035180351891
+"NHANES August 2021-August 2023",3515,397,"Survey-weighted correlation","bmi-ln_hscrp",0.501756804801598
+"NHANES August 2021-August 2023",3515,397,"Survey-weighted correlation","cap-ln_hscrp",0.320199987811216
+"NHANES 2017-March 2020",6016,619,"Weighted VIF","bmi",1.82777518800134
+"NHANES 2017-March 2020",6016,619,"Weighted VIF","cap",1.72606431429951
+"NHANES 2017-March 2020",6016,619,"Weighted VIF","ln_hscrp",1.37732038154393
+"NHANES August 2021-August 2023",3515,397,"Weighted VIF","bmi",1.92843135997079
+"NHANES August 2021-August 2023",3515,397,"Weighted VIF","cap",1.6602064732339
+"NHANES August 2021-August 2023",3515,397,"Weighted VIF","ln_hscrp",1.42041597692788
+"NHANES 2017-March 2020",6016,619,"Maximum condition index","BMI, CAP, and ln(hs-CRP)",2.17205883892977
+"NHANES 2017-March 2020",6016,619,"Maximum condition index","DII, BMI, CAP, and ln(hs-CRP)",2.1869561357844
+"NHANES August 2021-August 2023",3515,397,"Maximum condition index","BMI, CAP, and ln(hs-CRP)",2.24325162710235
+"NHANES August 2021-August 2023",3515,397,"Maximum condition index","DII, BMI, CAP, and ln(hs-CRP)",2.27340847036095

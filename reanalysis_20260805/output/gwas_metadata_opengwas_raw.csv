@@ -1,0 +1,5 @@
+"id","trait","build","group_name","category","subcategory","population","sex","author","nsnp","sample_size","year","ontology","unit","consortium","pmid","mr","priority","note","ncase","ncontrol"
+"ieu-b-35","C-Reactive protein level","HG19/GRCh37","public","Continuous","Immune system","European","Males and Females","Ligthart, S",2414379,204402,2018,NA,NA,"NA",30388399,1,0,"NA",NA,NA
+"ieu-b-40","body mass index","HG19/GRCh37","public","Continuous","Anthropometric","European","Males and Females","Yengo, L",2336260,681275,2018,NA,NA,"GIANT",30124842,1,0,"NA",NA,NA
+"ieu-b-111","triglycerides","HG19/GRCh37","public","Continuous","Lipid","European","Males and Females","Richardson, Tom",12321875,441016,2020,NA,NA,"UK Biobank",32203549,1,0,"NA",NA,NA
+"ebi-a-GCST90091033","Nonalcoholic fatty liver disease","HG19/GRCh37","public","NA","NA","European","NA","Ghodsian N",6784388,778614,2021,NA,NA,"NA",34841290,1,NA,"",8434,770180

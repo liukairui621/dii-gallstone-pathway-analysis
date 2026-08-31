@@ -1,0 +1,26 @@
+"Var1","Var2","Var3","Var4","Freq"
+"Yes","1 to 2 times in the last year","FALSE","Drinker",3
+"Yes","2 times a week","FALSE","Drinker",2
+"Yes","2 to 3 times a month","FALSE","Drinker",2
+"Yes","3 to 4 times a week","FALSE","Drinker",4
+"Yes","3 to 6 times in the last year","FALSE","Drinker",3
+"Yes","Every day","FALSE","Drinker",2
+"Yes","Never in the last year","FALSE","Drinker",676
+"Yes","Once a month","FALSE","Drinker",2
+"Yes","Once a week","FALSE","Drinker",4
+"Yes",NA,"FALSE","Drinker",1
+"Yes","1 to 2 times in the last year","TRUE","Drinker",412
+"Yes","2 times a week","TRUE","Drinker",390
+"Don't know","2 to 3 times a month","TRUE","Drinker",1
+"Yes","2 to 3 times a month","TRUE","Drinker",429
+"Yes","3 to 4 times a week","TRUE","Drinker",371
+"Yes","3 to 6 times in the last year","TRUE","Drinker",404
+"Yes","7 to 11 times in the last year","TRUE","Drinker",199
+"Yes","Every day","TRUE","Drinker",122
+"Yes","Nearly every day","TRUE","Drinker",255
+"Yes","Once a month","TRUE","Drinker",276
+"Yes","Once a week","TRUE","Drinker",317
+"Yes","Refused","TRUE","Drinker",2
+"Don't know","Never in the last year","FALSE","Non-drinker",4
+"No",NA,"FALSE","Non-drinker",357
+NA,NA,"FALSE",NA,410

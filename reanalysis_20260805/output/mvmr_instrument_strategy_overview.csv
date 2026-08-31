@@ -1,0 +1,3 @@
+"strategy","joint_exposure_variants_before_outcome_harmonization","harmonized_joint_variants","variants_shared_with_exact_set","variants_not_in_exact_set","outcome_variant_policy"
+"Exact-SNP",389,386,386,0,"FinnGen outcome association required for the exact rsID"
+"Proxy-assisted",437,433,386,47,"FinnGen outcome association required after proxy-assisted exposure extraction"

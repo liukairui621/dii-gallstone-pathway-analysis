@@ -1,0 +1,7 @@
+"strategy","exposure_id","conditional_F","covariance_assumption"
+"proxy_assisted","ieu-b-111",62.4646570008246,"SNP-exposure covariance fixed at zero"
+"proxy_assisted","ieu-b-35",16.3387035498667,"SNP-exposure covariance fixed at zero"
+"proxy_assisted","ieu-b-40",43.4631067373119,"SNP-exposure covariance fixed at zero"
+"exact_snp","ieu-b-111",52.409720917995,"SNP-exposure covariance fixed at zero"
+"exact_snp","ieu-b-35",17.5551634270878,"SNP-exposure covariance fixed at zero"
+"exact_snp","ieu-b-40",46.2295499187454,"SNP-exposure covariance fixed at zero"

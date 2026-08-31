@@ -1,0 +1,65 @@
+"cohort","variable","level","n"
+"primary","sex_f","Female",3536
+"primary","sex_f","Male",3351
+"primary","race_r","NH White",2523
+"primary","race_r","NH Black",1746
+"primary","race_r","Hispanic",1529
+"primary","race_r","NH Asian/Other",1089
+"primary","education_r","College+",4021
+"primary","education_r","HS/GED",1653
+"primary","education_r","Less than HS",1205
+"primary","education_r",NA,8
+"primary","pir_r","1.3-3.5",3193
+"primary","pir_r",">3.5",2028
+"primary","pir_r","<1.3",1666
+"primary","smoking_status","Never",3971
+"primary","smoking_status","Former",1699
+"primary","smoking_status","Current",1213
+"primary","smoking_status",NA,4
+"primary","alcohol_status_f","Drinker",6141
+"primary","alcohol_status_f","Non-drinker",576
+"primary","alcohol_status_f",NA,170
+"primary","pa_binary","Inactive",3963
+"primary","pa_binary","Any activity",2924
+"primary","diabetes_r","No",5618
+"primary","diabetes_r","Yes",1267
+"primary","diabetes_r",NA,2
+"primary","hypertension_f","No",4199
+"primary","hypertension_f","Yes",2678
+"primary","hypertension_f",NA,10
+"primary","statin_f","0",5333
+"primary","statin_f","1",1554
+"primary","estrogen_f","0",6692
+"primary","estrogen_f","1",195
+"validation","sex","Female",2472
+"validation","sex","Male",1987
+"validation","sex_f","Female",2472
+"validation","sex_f","Male",1987
+"validation","race_r","Non-Hispanic White",2789
+"validation","race_r","Non-Hispanic Black",486
+"validation","race_r","Other Hispanic",444
+"validation","race_r","Mexican American",284
+"validation","race_r","Other Race - Including Multi-Racial",271
+"validation","race_r","Non-Hispanic Asian",185
+"validation","education_r","College or above",3108
+"validation","education_r","HS graduate",874
+"validation","education_r","Less than HS",477
+"validation","pir_r","1.3-3.5",1980
+"validation","pir_r",">3.5",1690
+"validation","pir_r","<1.3",789
+"validation","smoking_status","Never",2637
+"validation","smoking_status","Former",1216
+"validation","smoking_status","Current",606
+"validation","alcohol_status_f","Drinker",3726
+"validation","alcohol_status_f","Non-drinker",733
+"validation","pa_binary","Any activity",3640
+"validation","pa_binary","Inactive",819
+"validation","diabetes_r","No",3674
+"validation","diabetes_r","Yes",628
+"validation","diabetes_r","Borderline",157
+"validation","hypertension_f","0",2734
+"validation","hypertension_f","1",1725
+"validation","statin_f","0",3104
+"validation","statin_f","1",1355
+"validation","estrogen_f","0",4165
+"validation","estrogen_f","1",294
